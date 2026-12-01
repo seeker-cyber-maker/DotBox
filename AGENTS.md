@@ -15,6 +15,11 @@ discovery, including shared variables and reused storage. Native disassembly
 remains required alongside engine readers; a decoder alone is not a def-use
 analyzer or a qualified live capture workflow. Read docs/DUNE_VALIDATION.md for
 the next original-Cryo-Dune transfer test and the earlier Dune CD exposure.
+For Dune II RTS economy or base building, read docs/DUNE2_ECONOMY.md and its
+evidence receipt before repeating discovery. The original first mission was won
+through bounded ordinary controls. The private track-overlay candidate correction
+has offline qualification; current visibility, public provider integration and
+full campaign play remain separate qualification.
 Read docs/DUNE_PROGRESS.md and docs/DUNE_OPTIMIZATION.md before repeating the
 isolated DOS-edition work: sparse observation, native bounded waits, checkpoint
 recovery and the Gurney frontier have recorded qualification. Use explicit
@@ -127,6 +132,13 @@ that fDisBull package qualification also qualifies DotBox or an untested host.
 Read docs/REPOSITORIES.md before publication. Preserve both account repositories
 and their independent histories. Do not force-push, install synchronization,
 publish packages or create scheduled work merely to complete a coding slice.
+Publish each completed, reviewable development or test checkpoint to both
+GitHub repositories and Agent BBS. For test-only work, commit a small authored
+result receipt with the exact tested source and material limits. Keep raw game
+evidence private and attach its durable identity to the BBS handoff. Verify both
+remote heads before recording publication as complete; routine discussion stays
+on the BBS. The user's standing publication instruction authorizes these
+checkpoint commits and board updates without repeated confirmation.
 For a local Mac build, read docs/LOCAL_MACOS_BUILD.md. Build helpers and authored
 runner tests do not qualify macOS execution; the native gate must execute its
 selected fixtures with no skips, and gameplay/rewind remain separate checks.
